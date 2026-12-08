@@ -18,7 +18,7 @@ RUN git clone --bare https://github.com/lausser/check_mssql_health.git ;\
 	git clone --bare https://github.com/bucardo/check_postgres.git ;\
 	git -C check_postgres.git archive --prefix=check_postgres/ 58de936fdfe4073413340cbd9061aa69099f1680 |tar -x ;\
 	git clone --bare https://github.com/matteocorti/check_ssl_cert.git ;\
-	git -C check_ssl_cert.git archive --prefix=check_ssl_cert/ 341b5813108fb2367ada81e866da989ea4fb29e7 |tar -x ;\
+	git -C check_ssl_cert.git archive --prefix=check_ssl_cert/ a4802ec5f146f8088f1d4cce9d29efe242f8c2e7 |tar -x ;\
 	rm -rf *.git
 
 
